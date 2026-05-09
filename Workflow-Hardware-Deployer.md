@@ -2,7 +2,7 @@
 
 **Role:** [Hardware Deployer](User-Roles#hardware-deployer)
 
-The hardware deployer configures and flashes firmware onto sensor nodes using the host application's Flash Device tab. Flashing a currently-deployed node requires removing it from its enclosure to plug it into the laptop.
+The hardware deployer configures and flashes firmware onto sensor nodes using the host application's Flash Device tab. Flashing a current monitor node requires removing it from its enclosure to plug it into the laptop.
 
 **Pages involved:**
 - **Tab 2 — Receiver Pairing:** Forget a node before re-flashing it with a new identity
