@@ -11,11 +11,11 @@ Wireless sensor network for monitoring lab environments (fridges, doors, current
 
 ## Workflows
 
-- [Dashboard Viewer](Workflow:-Dashboard-Viewer)
-- [Lab Technician / Operator](Workflow:-Lab-Technician)
-- [Hardware Deployer](Workflow:-Hardware-Deployer)
-- [Developer / Template Author](Workflow:-Developer)
+- [Dashboard Viewer](Workflow-Dashboard-Viewer)
+- [Lab Technician / Operator](Workflow-Lab-Technician)
+- [Hardware Deployer](Workflow-Hardware-Deployer)
+- [Developer / Template Author](Workflow-Developer)
 
 ## Third-Party Integrations
 
-- [Grafana Cloud](Integration:-Grafana-Cloud)
+- [Grafana Cloud](Integration-Grafana-Cloud)
