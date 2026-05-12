@@ -19,5 +19,5 @@ The Dashboard Viewer interacts only with Grafana Cloud. No installation or confi
 
 ## Notes
 
-- If a node appears offline, the lab technician should verify that the host application is running and that the node is toggled to "Listen" in the Receiver Pairing tab.
-- Data is pushed to Grafana only for nodes that the lab technician has explicitly enabled. If a sensor you expect to see is missing, contact the lab technician.
+- If a node appears offline, verify that the host application is running and that the node is toggled to "Listen" in the Receiver Pairing tab.
+- Data is pushed to Grafana only for nodes that have been explicitly enabled. If a sensor you expect to see is missing, verify that the node is enabled in the pairing tab.
