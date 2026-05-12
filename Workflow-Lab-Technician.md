@@ -12,22 +12,21 @@ The lab technician runs the host application on the Windows laptop. Their primar
 
 ## First-Time Setup
 
-1. Obtain `app.exe` and a `.env` file containing the Grafana Cloud credentials from the project developer.
-2. Place both files in the same folder and double-click `app.exe` to launch.
+1. Obtain `app.exe` from the github's dist/ .
+2. Double-click `app.exe` to launch.
 3. Plug the receiver node into the laptop via USB.
 
 ## Starting the Data Stream
 
 1. Go to the **Data Stream** tab (Tab 1).
 2. Click **Start Listening**. The app will auto-detect the receiver's COM port. If multiple candidates are found, a dialog will prompt you to choose.
-3. The log will begin showing received packets. The receiver also emits a heartbeat every 10 seconds of idle — this is normal. A warning about "no data for 30s" means the receiver hardware may need attention.
+3. The log will begin showing received packets. A warning about "no data for 30s" means the receiver hardware may need attention.
 
 ## Pairing Nodes
 
 1. Go to the **Receiver Pairing** tab (Tab 2). Nodes that have broadcast at least once appear here automatically.
 2. Click **Listen** next to each node you want to push to Grafana. Only listened nodes send data to the dashboard.
-3. Optionally assign a display name to each node for easier identification.
-4. Listen state and names are saved and restored automatically when the app restarts.
+3. Listen state and names are saved and restored automatically when the app restarts.
 
 ## Forgetting a Node
 
