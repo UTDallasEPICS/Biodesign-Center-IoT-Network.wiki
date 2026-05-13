@@ -13,6 +13,7 @@ The lab technician runs the host application on the Windows laptop. Their primar
 ## First-Time Setup
 
 1. Obtain `app.exe` from the github's dist/ .
+1. Obtain `.env` with credentials for the Grafana; place in same directory running the app.
 2. Double-click `app.exe` to launch.
 3. Plug the receiver node into the laptop via USB.
 
